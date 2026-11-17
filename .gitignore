@@ -1,0 +1,28 @@
+# Backups and autosaves
+*-backups/
+_autosave-*
+*.bak
+*-bak
+*~
+\#auto_saved_files\#
+
+# Lock files (exist while KiCad has the project open)
+~*.lck
+*.lck
+
+# Per-user state: open windows, layer visibility, zoom
+*.kicad_prl
+fp-info-cache
+
+# Generated files
+*.net
+*-cache.lib
+
+# Fabrication outputs: delete these lines if you want to commit them
+gerbers/
+production/
+*.gbr
+*.drl
+
+# macOS
+.DS_Store
