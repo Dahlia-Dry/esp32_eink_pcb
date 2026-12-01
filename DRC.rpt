@@ -1,0 +1,162 @@
+** Drc report for esp32_eink.kicad_pcb **
+** Created on 2026-12-01T11:42:38 **
+** Report includes: Errors **
+
+** Found 36 DRC violations **
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(165.8000 mm, 49.1071 mm): Track [Net-(D1-Pad1)] on F.Cu, length 0.8485 mm
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(165.1187 mm, 46.8149 mm): Track [Net-(D1-Pad3)] on F.Cu, length 0.8663 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(165.6663 mm, 47.6610 mm): Track [Net-(D1-Pad1)] on F.Cu, length 0.7985 mm
+    @(166.1663 mm, 47.6610 mm): Pad A5 [Net-(J2-CC1)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(165.1663 mm, 47.6610 mm): Track [Net-(D1-Pad3)] on F.Cu, length 0.7985 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(164.6663 mm, 48.4595 mm): Track [Net-(D1-Pad1)] on F.Cu, length 0.7985 mm
+    @(164.1663 mm, 47.6610 mm): Pad B6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(165.2000 mm, 48.5071 mm): Track [Net-(D1-Pad1)] on F.Cu, length 0.4861 mm
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(164.1663 mm, 48.7337 mm): Track [Net-(D1-Pad3)] on F.Cu, length 1.0727 mm
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(164.1663 mm, 46.9010 mm): Track [Net-(D1-Pad3)] on F.Cu, length 0.7600 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(165.6187 mm, 48.5071 mm): Track [Net-(D1-Pad1)] on F.Cu, length 0.4187 mm
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)
+    Local override; error
+    @(106.1177 mm, 103.5855 mm): PTH pad 2 [GND] of J6
+    @(104.8731 mm, 103.5855 mm): PTH pad 1 [LIPO_+] of J6
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)
+    Local override; error
+    @(106.1177 mm, 103.5855 mm): PTH pad 2 [GND] of J6
+    @(104.8731 mm, 103.5855 mm): PTH pad 1 [LIPO_+] of J6
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(164.1663 mm, 47.6610 mm): Pad B6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(163.6663 mm, 47.6610 mm): Pad A8 [unconnected-(J2-SBU1-PadA8)] of J2 on F.Cu
+    @(163.1663 mm, 47.6610 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(163.6663 mm, 47.6610 mm): Pad A8 [unconnected-(J2-SBU1-PadA8)] of J2 on F.Cu
+    @(164.1663 mm, 47.6610 mm): Pad B6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(162.5163 mm, 47.6618 mm): Pad A9 [VCC_5V] of J2 on F.Cu
+    @(163.1663 mm, 47.6610 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(162.5163 mm, 47.6618 mm): Pad B4 [VCC_5V] of J2 on F.Cu
+    @(163.1663 mm, 47.6610 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(165.6663 mm, 47.6610 mm): Pad B7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(166.1663 mm, 47.6610 mm): Pad A5 [Net-(J2-CC1)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(165.6663 mm, 47.6610 mm): Pad B7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(166.6663 mm, 47.6610 mm): Pad B8 [unconnected-(J2-SBU2-PadB8)] of J2 on F.Cu
+    @(167.3163 mm, 47.6618 mm): Pad B9 [VCC_5V] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(166.6663 mm, 47.6610 mm): Pad B8 [unconnected-(J2-SBU2-PadB8)] of J2 on F.Cu
+    @(167.3163 mm, 47.6618 mm): Pad A4 [VCC_5V] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1952 mm)
+    Local override; error
+    @(166.6663 mm, 47.6610 mm): Pad B8 [unconnected-(J2-SBU2-PadB8)] of J2 on F.Cu
+    @(166.1663 mm, 47.6610 mm): Pad A5 [Net-(J2-CC1)] of J2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(98.3000 mm, 32.9000 mm): Zone 'GND' [GND] on F.Cu and B.Cu, priority 0
+    @(177.3000 mm, 108.3500 mm): Pad 1 [GND] of S1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(163.6663 mm, 47.6610 mm): Pad A8 [unconnected-(J2-SBU1-PadA8)] of J2 on F.Cu
+    @(163.1663 mm, 47.6610 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(163.6663 mm, 47.6610 mm): Pad A8 [unconnected-(J2-SBU1-PadA8)] of J2 on F.Cu
+    @(164.1663 mm, 47.6610 mm): Pad B6 [Net-(D1-Pad3)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(162.5163 mm, 47.6618 mm): Pad A9 [VCC_5V] of J2 on F.Cu
+    @(163.1663 mm, 47.6610 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(162.5163 mm, 47.6618 mm): Pad B4 [VCC_5V] of J2 on F.Cu
+    @(163.1663 mm, 47.6610 mm): Pad B5 [Net-(J2-CC2)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(164.1663 mm, 47.6610 mm): Pad B6 [Net-(D1-Pad3)] of J2 on F.Cu
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(165.6663 mm, 47.6610 mm): Pad B7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(166.1663 mm, 47.6610 mm): Pad A5 [Net-(J2-CC1)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(165.6663 mm, 47.6610 mm): Pad B7 [Net-(D1-Pad1)] of J2 on F.Cu
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(166.6663 mm, 47.6610 mm): Pad B8 [unconnected-(J2-SBU2-PadB8)] of J2 on F.Cu
+    @(166.1663 mm, 47.6610 mm): Pad A5 [Net-(J2-CC1)] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(166.6663 mm, 47.6610 mm): Pad B8 [unconnected-(J2-SBU2-PadB8)] of J2 on F.Cu
+    @(167.3163 mm, 47.6618 mm): Pad A4 [VCC_5V] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(166.6663 mm, 47.6610 mm): Pad B8 [unconnected-(J2-SBU2-PadB8)] of J2 on F.Cu
+    @(167.3163 mm, 47.6618 mm): Pad B9 [VCC_5V] of J2 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.1177 mm, 103.5855 mm): PTH pad 2 [GND] of J6
+    @(104.8731 mm, 103.5855 mm): PTH pad 1 [LIPO_+] of J6
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.1177 mm, 103.5855 mm): PTH pad 2 [GND] of J6
+    @(104.8731 mm, 103.5855 mm): PTH pad 1 [LIPO_+] of J6
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(165.1663 mm, 47.6610 mm): Pad A6 [Net-(D1-Pad3)] of J2 on F.Cu
+    @(164.6663 mm, 47.6610 mm): Pad A7 [Net-(D1-Pad1)] of J2 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
